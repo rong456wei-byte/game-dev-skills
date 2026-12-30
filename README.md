@@ -17,17 +17,17 @@
 
 ## 在另一个 Codex 环境中安装
 
-确保目标环境的 Git 能读取 [rong456wei-byte/game-dev-skills](https://github.com/rong456wei-byte/game-dev-skills)。私有仓库需要 GitHub 访问权限。把下面这段话复制到 Codex 即可发起安装。
+这是[公开仓库](https://github.com/rong456wei-byte/game-dev-skills)，无需登录 GitHub。把下面这段话复制到能访问 GitHub 的 Codex 环境即可发起安装。
 
 ```text
 请用 $skill-installer 从 https://github.com/rong456wei-byte/game-dev-skills 安装 skills/ 下的全部 8 个技能。
-使用 --method git，按原目录名并列安装。跳过已存在的同名技能并告知我，最后确认 game-skill 能读取五个专项技能。
+使用 --method download 直接下载，按原目录名并列安装。先检查并跳过已安装的同名技能，最后确认 game-skill 能读取五个专项技能。
 ```
 
 批量安装时，传给 `install-skill-from-github.py` 的完整参数如下。
 
 ```text
---url https://github.com/rong456wei-byte/game-dev-skills --method git --path skills/game-skill skills/game-choice-review skills/game-resource-path skills/game-test-protocol skills/game-delivery-review skills/game-skill-distill skills/game-design-mvp skills/game-playtest
+--url https://github.com/rong456wei-byte/game-dev-skills --method download --path skills/game-skill skills/game-choice-review skills/game-resource-path skills/game-test-protocol skills/game-delivery-review skills/game-skill-distill skills/game-design-mvp skills/game-playtest
 ```
 
 ## 手动安装与调用

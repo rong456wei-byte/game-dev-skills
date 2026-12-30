@@ -1,4 +1,4 @@
 interface:
   display_name: "试玩实验设计"
-  short_description: "把体验假设转成可执行的试玩方案，事前写清样本、指标与判定条件"
-  default_prompt: "用 $game-test-protocol 把这个游戏体验假设写成可执行的试玩实验卡。"
+  short_description: "区分盲玩与知情续玩，将体验假设和已有游戏规则转成可复测的实验"
+  default_prompt: "用 $game-test-protocol 设计试玩实验卡，说明可用的先验知识、对照条件、反例和规则复核标准。"

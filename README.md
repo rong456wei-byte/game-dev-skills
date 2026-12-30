@@ -10,8 +10,8 @@
 | 为了验证核心假设，哪些需求可以删掉？ | [游戏策划 MVP 需求](skills/game-design-mvp/SKILL.md) | `$game-design-mvp` |
 | 哪个选择会让玩家失去达标机会？ | [资源路径检查](skills/game-resource-path/SKILL.md) | `$game-resource-path` |
 | 玩家在点击前能看懂代价和后果吗？ | [玩家决策评审](skills/game-choice-review/SKILL.md) | `$game-choice-review` |
-| 怎样用试玩验证这个判断？ | [试玩实验设计](skills/game-test-protocol/SKILL.md) | `$game-test-protocol` |
-| 新手任务卡在哪里，如何复现？ | [模拟真人游戏测试](skills/game-playtest/SKILL.md) | `$game-playtest` |
+| 怎样区分盲玩、知情续玩和规则复测？ | [试玩实验设计](skills/game-test-protocol/SKILL.md) | `$game-test-protocol` |
+| 怎样探索陌生游戏、积累规则并跨对话续玩？ | [模拟真人游戏测试](skills/game-playtest/SKILL.md) | `$game-playtest` |
 | 哪些调整可以提前交付可测版本？ | [研发交付复盘](skills/game-delivery-review/SKILL.md) | `$game-delivery-review` |
 | 怎样把一次纠错提炼为可复用规则？ | [研发经验提炼](skills/game-skill-distill/SKILL.md) | `$game-skill-distill` |
 
@@ -39,6 +39,16 @@
 在新会话里输入技能调用名和要检查的材料，例如
 
 > $game-skill 玩家在新手阶段既能购买装饰，又要收集木材建仓。请检查提前购买是否会卡住主线，并设计一次最小试玩验证。
+
+## 从第一次探索到下一次续玩
+
+> $game-playtest 试玩这款陌生游戏，尝试完成第一章。边玩边记录规则、资源来源和卡点，在项目根目录保存游戏知识库与交接。
+
+> $game-playtest 用上次的游戏 ID 和知识库继续。先核对当前存档与构建，换包后优先复核下一步要用的规则。
+
+> $game-test-protocol 验证新玩家能否找到激活入口。把首次无帮助操作与读过记录的复测分开，写出能推翻旧结论的对照。
+
+使用同一工作区的 `PlaytestKnowledge/<游戏ID>/`，或指定同一个可访问的库根目录。记录保留在本地，安装技能不会带走游戏数据。脚本与无 Python 时的记录方式见[知识库与续玩说明](skills/game-playtest/references/knowledge.md)。纯盲玩先隔离历史解法。
 
 ## 运行示例
 

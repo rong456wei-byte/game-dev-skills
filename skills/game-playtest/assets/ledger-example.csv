@@ -1,0 +1,8 @@
+run_id,step,task_id,action_id,resource,before,delta,after,reason,optional
+example,1,080,claim,木材,0,100,100,新手奖励,0
+example,2,081,build,木材,100,-30,70,建房,0
+example,3,082,shop,木材,70,-30,40,购买装饰,1
+example,4,083,claim2,木材,40,10,50,任务奖励,0
+example,5,084,road,木材,50,-20,30,修路,0
+example,6,085,talk,木材,30,0,30,对话,0
+example,7,086,check,木材,30,0,30,建仓前检查,0

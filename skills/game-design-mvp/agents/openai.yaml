@@ -1,0 +1,7 @@
+interface:
+  display_name: "游戏策划MVP需求"
+  short_description: "按最低成本编写、审查并删减游戏MVP策划需求"
+  default_prompt: "使用 $game-design-mvp 编写或审查这项MVP游戏策划需求。"
+
+policy:
+  allow_implicit_invocation: true

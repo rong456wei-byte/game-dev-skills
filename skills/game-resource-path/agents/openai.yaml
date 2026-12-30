@@ -1,0 +1,4 @@
+interface:
+  display_name: "资源路径检查"
+  short_description: "根据库存与动作代价核算可行路径，定位第一次失去达标机会的选择"
+  default_prompt: "用 $game-resource-path 检查这份游戏配置中哪些首选还能达标，并给出复算路径。"

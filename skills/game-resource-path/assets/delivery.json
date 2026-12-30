@@ -1,0 +1,7 @@
+{
+  "initial": {"stock": 3, "delivered": 0},
+  "goal": {"delivered": 1},
+  "actions": [
+    {"id": "deliver", "cost": {"stock": 4}, "gain": {"delivered": 1}, "limit": 1}
+  ]
+}

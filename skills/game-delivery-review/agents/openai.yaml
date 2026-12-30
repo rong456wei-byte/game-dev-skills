@@ -1,0 +1,4 @@
+interface:
+  display_name: "研发交付复盘"
+  short_description: "结合依赖关系、工时和返工记录，比较哪些调整能提前交付可测版本"
+  default_prompt: "用 $game-delivery-review 找出制约这个版本交付的环节，并比较最低成本的调整。"

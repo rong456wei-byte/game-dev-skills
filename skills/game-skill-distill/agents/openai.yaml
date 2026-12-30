@@ -1,0 +1,4 @@
+interface:
+  display_name: "研发经验提炼"
+  short_description: "从一次人工纠错与反例中提炼可复用的游戏研发技能和检验用例"
+  default_prompt: "用 $game-skill-distill 将这次游戏研发复盘提炼成可复用的判断规则和测试用例。"

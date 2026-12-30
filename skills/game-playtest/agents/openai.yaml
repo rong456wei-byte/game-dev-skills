@@ -1,0 +1,4 @@
+interface:
+  display_name: "模拟真人游戏测试"
+  short_description: "模拟新手推进，识别引导卡点、资源短缺、重复结算和操作反馈问题"
+  default_prompt: "请用 $game-playtest 检查当前游戏的新手任务，定位首次阻断和体验风险，列出复现证据和回归步骤。"

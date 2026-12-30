@@ -1,0 +1,4 @@
+interface:
+  display_name: "玩家决策评审"
+  short_description: "用玩家可见的信息检查界面选择与操作反馈，提出可验证的改动"
+  default_prompt: "用 $game-choice-review 评审这一步玩家能否看懂选择，并给出最小验证办法。"

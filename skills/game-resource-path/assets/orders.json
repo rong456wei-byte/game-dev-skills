@@ -1,0 +1,10 @@
+{
+  "initial": {"flowers": 6, "cash": 0},
+  "goal": {"cash": 40},
+  "actions": [
+    {"id": "A", "cost": {"flowers": 2}, "gain": {"cash": 12}, "limit": 1},
+    {"id": "B", "cost": {"flowers": 3}, "gain": {"cash": 20}, "limit": 1},
+    {"id": "C", "cost": {"flowers": 3}, "gain": {"cash": 21}, "limit": 1},
+    {"id": "D", "cost": {"flowers": 4}, "gain": {"cash": 25}, "limit": 1}
+  ]
+}

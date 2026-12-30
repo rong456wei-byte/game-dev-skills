@@ -15,7 +15,22 @@
 | 哪些调整可以提前交付可测版本？ | [研发交付复盘](skills/game-delivery-review/SKILL.md) | `$game-delivery-review` |
 | 怎样把一次纠错提炼为可复用规则？ | [研发经验提炼](skills/game-skill-distill/SKILL.md) | `$game-skill-distill` |
 
-## 安装与调用
+## 在另一个 Codex 环境中安装
+
+确保目标环境的 Git 能读取 [rong456wei-byte/game-dev-skills](https://github.com/rong456wei-byte/game-dev-skills)。私有仓库需要 GitHub 访问权限。把下面这段话复制到 Codex 即可发起安装。
+
+```text
+请用 $skill-installer 从 https://github.com/rong456wei-byte/game-dev-skills 安装 skills/ 下的全部 8 个技能。
+使用 --method git，按原目录名并列安装。跳过已存在的同名技能并告知我，最后确认 game-skill 能读取五个专项技能。
+```
+
+批量安装时，传给 `install-skill-from-github.py` 的完整参数如下。
+
+```text
+--url https://github.com/rong456wei-byte/game-dev-skills --method git --path skills/game-skill skills/game-choice-review skills/game-resource-path skills/game-test-protocol skills/game-delivery-review skills/game-skill-distill skills/game-design-mvp skills/game-playtest
+```
+
+## 手动安装与调用
 
 下载或克隆仓库，将 [skills](skills/) 下需要的 `game-*` 文件夹完整复制到个人技能目录 `~/.agents/skills/`，在 Windows 上对应 `%USERPROFILE%\.agents\skills\`。如果已经安装同名技能，先检查已有版本，避免重复安装或覆盖本地修改。
 
